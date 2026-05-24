@@ -1,0 +1,5 @@
+1. Buatlah program Java yang mengimplementasikan struktur data Stack dengan metode LIFO (Last In First Out) menggunakan minimal 8 data integer, tampilkan proses push dan pop serta isi stack sebelum dan sesudah proses pop, kemudian jelaskan cara kerja konsep LIFO dan analisis kompleksitas waktu operasinya. (25 Poin)
+
+2. Buatlah program Java yang mengimplementasikan struktur data Queue dengan metode FIFO (First In First Out) menggunakan minimal 8 data integer, tampilkan proses enqueue dan dequeue serta isi queue sebelum dan sesudah proses dequeue, kemudian jelaskan cara kerja konsep FIFO dan analisis kompleksitas waktu operasinya. (25 Poin)
+
+3. Buatlah program Java yang mengurutkan minimal 8 data integer menggunakan metode Quick Sort, tampilkan data sebelum dan sesudah diurutkan, serta jelaskan secara singkat cara kerja algoritma Quick Sort. (20 Poin)
